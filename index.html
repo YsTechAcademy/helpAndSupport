@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support | YS-Tech Academy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --cherry-red: #D2042D;
+            --deep-black: #1A1A1A;
+            --soft-gray: #718096;
+            --bg-color: #FFFFFF;
+            --card-bg: #F8FAFC;
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--deep-black);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 24px;
+        }
+
+        .support-container {
+            width: 100%;
+            max-width: 500px;
+            text-align: center;
+        }
+
+        .header-label {
+            color: var(--cherry-red);
+            text-transform: uppercase;
+            font-weight: 800;
+            font-size: 0.75rem;
+            letter-spacing: 3px;
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin: 0 0 16px 0;
+            letter-spacing: -1px;
+            line-height: 1.2;
+        }
+
+        .description {
+            font-size: 1.1rem;
+            color: var(--soft-gray);
+            line-height: 1.6;
+            margin-bottom: 40px;
+            padding: 0 10px;
+        }
+
+        /* Android-Style Premium Card */
+        .mail-card {
+            background-color: var(--card-bg);
+            padding: 32px 24px;
+            border-radius: 24px;
+            border: 1px solid #E2E8F0;
+            text-decoration: none;
+            display: block;
+            transition: all 0.2s ease-in-out;
+        }
+
+        .mail-card:active {
+            transform: scale(0.97);
+            background-color: #F1F5F9;
+        }
+
+        .mail-icon {
+            font-size: 2rem;
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .mail-address {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--cherry-red);
+            display: block;
+            word-break: break-all;
+        }
+
+        .sub-text {
+            font-size: 0.85rem;
+            color: var(--soft-gray);
+            margin-top: 8px;
+            display: block;
+            font-weight: 600;
+        }
+
+        .footer {
+            margin-top: 60px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #CBD5E1;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Standard Android shadow for the card */
+        .shadow-sm {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="support-container">
+        <span class="header-label">YS-Tech Academy</span>
+        
+        <h1>Help & Support</h1>
+        
+        <p class="description">
+            Having trouble with a module or experiencing a technical glitch? Our specialized team is here to assist you.
+        </p>
+
+        <a href="mailto:ystechacademy@gmail.com" class="mail-card shadow-sm">
+            <span class="mail-icon">✉️</span>
+            <span class="mail-address">ystechacademy@gmail.com</span>
+            <span class="sub-text">Tap to send a direct message</span>
+        </a>
+
+        <div class="footer">
+            &copy; 2026 YS-Tech Academy Mobility Solutions
+        </div>
+    </div>
+
+</body>
+</html>
